@@ -2,11 +2,12 @@
 
 ## Login Requirements
 
-- Username: admin
-- Password: 12345
+* Username: admin
+* Password: 12345
 
 ## Known Issue
 
-Login validation incorrectly accepts invalid credentials.
+Login validation now accepts only valid credentials.
 
-Status: Bug Found
+Status: Fixed
+
